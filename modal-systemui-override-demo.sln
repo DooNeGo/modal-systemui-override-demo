@@ -1,0 +1,32 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "modal-systemui-override-demo", "modal-systemui-override-demo\modal-systemui-override-demo.csproj", "{E6C02B37-0815-4F27-83DB-948BDE276750}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "modal-systemui-override-demo.Droid", "modal-systemui-override-demo.Droid\modal-systemui-override-demo.Droid.csproj", "{5294CB95-6C06-4956-A048-5069ADBA64DD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "modal-systemui-override-demo.iOS", "modal-systemui-override-demo.iOS\modal-systemui-override-demo.iOS.csproj", "{641EB0DC-7CEA-4587-A9D4-C145BE92271E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E6C02B37-0815-4F27-83DB-948BDE276750}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E6C02B37-0815-4F27-83DB-948BDE276750}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E6C02B37-0815-4F27-83DB-948BDE276750}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E6C02B37-0815-4F27-83DB-948BDE276750}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5294CB95-6C06-4956-A048-5069ADBA64DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5294CB95-6C06-4956-A048-5069ADBA64DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5294CB95-6C06-4956-A048-5069ADBA64DD}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{5294CB95-6C06-4956-A048-5069ADBA64DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5294CB95-6C06-4956-A048-5069ADBA64DD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5294CB95-6C06-4956-A048-5069ADBA64DD}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{641EB0DC-7CEA-4587-A9D4-C145BE92271E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{641EB0DC-7CEA-4587-A9D4-C145BE92271E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{641EB0DC-7CEA-4587-A9D4-C145BE92271E}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{641EB0DC-7CEA-4587-A9D4-C145BE92271E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{641EB0DC-7CEA-4587-A9D4-C145BE92271E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{641EB0DC-7CEA-4587-A9D4-C145BE92271E}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
